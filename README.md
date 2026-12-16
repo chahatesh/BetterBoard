@@ -1,5 +1,7 @@
 # BetterBoard
 
+Disclamer to any revewer - I am not getting this fabcrated 
+
 BetterBoard is a custom PCB I designed in KiCad. This repo contains the PCB design, schematics, and manufacturing files.
 
 Betterboard is designed to operate efficiently on battery power and includes several debug LEDs. I created it because many of my projects rely on batteries, and troubleshooting them is often a major pain.
